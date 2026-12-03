@@ -1,4 +1,4 @@
-FROM linuxserver/webtop:alpine-kde-588d6df6-ls154
+FROM linuxserver/webtop:alpine-kde-bb366160-ls158
 
 # MAX_RES capped the Xvfb screen on older X11 bases; this Wayland base ignores it.
 # Kept for an X11 fallback. Small plans are handled by railway-gate.sh.
