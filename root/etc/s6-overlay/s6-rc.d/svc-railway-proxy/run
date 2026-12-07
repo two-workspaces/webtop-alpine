@@ -1,0 +1,6 @@
+#!/usr/bin/with-contenv sh
+# Railway's port in front of Selkies; see /usr/local/bin/railway-proxy.
+# A real s6-rc service rather than /custom-services.d: this Alpine base's s6-overlay 3.2.3
+# reads user bundles from /etc/s6-overlay/user-bundles.d, and linuxserver's custom-service
+# loader still writes to s6-rc.d/user, so its services are copied but never started.
+exec python3 /usr/local/bin/railway-proxy
