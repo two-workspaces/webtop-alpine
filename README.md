@@ -32,7 +32,7 @@ Notes and limits:
 
 - Keep the login strong: the password gate is the whole security model for a desktop with sudo.
 - Only `/config` (the home directory) persists. Packages installed with `apk` live outside it and are gone after a redeploy; reinstall them or keep a setup script in your home.
-- Rendering is CPU-based (no GPU on Railway). Fine for desktop apps and light video; not for 3D or heavy media work.
+- Rendering is CPU-based (no GPU on Railway). Fine for desktop apps and light video; not for 3D or heavy media work. To save memory, Plasma draws with Qt's software renderer and window effects and animations are off; turn effects back on in System Settings > Window Management > Desktop Effects.
 - Needs at least 1 GB of memory: KDE Plasma idles at about 900 MB. On the 0.5 GB Free plan the service shows a page saying so instead of starting a desktop that would keep restarting. Give it 2 GB if you run a browser or an IDE inside.
 - No Docker daemon inside the desktop.
 - Prefer another desktop? The same author publishes [Ubuntu XFCE](https://railway.com/deploy/linux-desktop?referralCode=sLjDXb), [KDE Plasma](https://railway.com/deploy/linux-desktop-kde?referralCode=sLjDXb), [MATE](https://railway.com/deploy/linux-desktop-mate?referralCode=sLjDXb), [i3](https://railway.com/deploy/linux-desktop-i3?referralCode=sLjDXb), [LXQt](https://railway.com/deploy/linux-desktop-lxqt?referralCode=sLjDXb), [Arch](https://railway.com/deploy/linux-desktop-arch?referralCode=sLjDXb), [Debian](https://railway.com/deploy/linux-desktop-debian?referralCode=sLjDXb) and [Alpine](https://railway.com/deploy/linux-desktop-alpine?referralCode=sLjDXb) flavours.
